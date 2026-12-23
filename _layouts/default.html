@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.key == "home" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/site.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="site">
+  <nav>
+    <a href="{{ site.baseurl }}/privacy/">プライバシーポリシー</a>
+    <a href="{{ site.baseurl }}/support/">サポート</a>
+  </nav>
+  <p>© 2026 株式会社Tetrabox</p>
+</footer>
+</body>
+</html>
